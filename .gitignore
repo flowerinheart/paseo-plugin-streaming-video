@@ -1,0 +1,15 @@
+node_modules/
+.env
+.env.*
+!.env.example
+streaming-video.json
+.cache/
+reports/
+*.mp4
+*.mov
+*.webm
+*.m4v
+*.mp3
+*.pem
+*.key
+*.log

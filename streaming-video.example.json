@@ -1,0 +1,23 @@
+{
+  "_comment": "Copy to ~/.paseo/streaming-video.json (or $PASEO_HOME/streaming-video.json). No file is needed for zero-config Official Relay + Local/LAN mode.",
+  "relayMode": "auto",
+  "lan": true,
+  "port": 9780,
+  "allowedRoots": [],
+  "official": {
+    "quickTunnel": false,
+    "cloudflaredPath": "cloudflared",
+    "maxRelayBytes": 134217728
+  },
+  "vps": {
+    "url": "https://video.example.com",
+    "host": "video.example.com",
+    "port": 22,
+    "user": "paseo-gw",
+    "transport": "gateway",
+    "proxy": "relay",
+    "remotePort": 18080,
+    "publicPath": "",
+    "socketDir": "/run/paseo-gw"
+  }
+}

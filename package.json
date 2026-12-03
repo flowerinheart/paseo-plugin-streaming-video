@@ -1,0 +1,42 @@
+{
+  "name": "paseo-streaming-video",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Zero-config Paseo streaming video & audio plugin supporting Paseo Official Relay, LAN/Tailscale direct streaming, and self-hosted VPS gateways",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "check": "node scripts/embed-player.mjs && npm run typecheck && node --check server/media-service.mjs && node --check server/config.mjs && node --check server/tunnel.mjs && node --check public/player.js",
+    "inspect": "node scripts/inspect-media.mjs",
+    "probe": "node scripts/probe-range.mjs",
+    "smoke": "node scripts/smoke.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test/*.test.mjs"
+  },
+  "files": [
+    "paseo-plugin.json",
+    "OVERVIEW.md",
+    "streaming-video.example.json",
+    "index.client.tsx",
+    "index.server.ts",
+    "client/",
+    "server/",
+    "shared/",
+    "public/",
+    "gateway/",
+    "scripts/ssh-ws-proxy.mjs"
+  ],
+  "devDependencies": {
+    "@getpaseo/plugin": "0.14.0",
+    "@tanstack/react-query": "5.90.11",
+    "@types/react": "~19.2.0",
+    "@types/node": "^22.0.0",
+    "react": "19.1.0",
+    "react-native": "0.81.5",
+    "typescript": "^5.9.3",
+    "zod": "^4.4.3"
+  },
+  "license": "MIT"
+}
